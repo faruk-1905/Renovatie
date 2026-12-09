@@ -185,8 +185,8 @@
       "id": "18",
       "name": "Bureau",
       "cents": 61600,
-      "paid": false,
-      "paidCents": 0,
+      "paid": true,
+      "paidCents": 61600,
       "dueDate": "2026-12-26",
       "priority": "low",
       "notes": ""
