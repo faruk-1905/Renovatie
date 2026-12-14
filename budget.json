@@ -174,12 +174,12 @@
     {
       "id": "17",
       "name": "Deuren",
-      "cents": 500000,
+      "cents": 630000,
       "paid": false,
       "paidCents": 0,
       "dueDate": "",
       "priority": "high",
-      "notes": ""
+      "notes": "3000 stalendeur\n3300 kimpen"
     },
     {
       "id": "18",
