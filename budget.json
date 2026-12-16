@@ -254,9 +254,9 @@
     {
       "id": "b256b96f-7555-4e0f-bd9f-6aa5da18d44e",
       "name": "Cbs-tegels",
-      "cents": 1100000,
+      "cents": 1070000,
       "paid": false,
-      "paidCents": 0,
+      "paidCents": 920000,
       "dueDate": "",
       "priority": "high",
       "notes": ""
